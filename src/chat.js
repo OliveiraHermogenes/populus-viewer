@@ -261,6 +261,7 @@ export default class Chat extends Component {
               key={event.getId()}
               resourceAlias={props.resourceAlias}
               canRedact={canRedact}
+              replacingEventId={event.replacingEventId()}
               event={event} />
           )
           break
@@ -271,6 +272,7 @@ export default class Chat extends Component {
               key={event.getId()}
               resourceAlias={props.resourceAlias}
               canRedact={canRedact}
+              replacingEventId={event.replacingEventId()}
               event={event} />
           )
           break
@@ -302,6 +304,7 @@ export default class Chat extends Component {
               <EmoteMessage reactions={reactions}
                 key={event.getId()}
                 canRedact={canRedact}
+                replacingEventId={event.replacingEventId()}
                 event={event} />
             )
           }

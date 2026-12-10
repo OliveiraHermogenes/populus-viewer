@@ -122,6 +122,7 @@ function TextNotification (props) {
     <TextMessage
       reactions={{}}
       displayOnly={true}
+      replacingEventId={props.event.replacingEventId()}
       event={props.event} />
   </Notification>
 }
